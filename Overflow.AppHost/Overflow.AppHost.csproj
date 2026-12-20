@@ -13,4 +13,8 @@
     <PackageReference Include="Aspire.Hosting.Keycloak" Version="17.0.1-preview.1.26602.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\QuestionService\QuestionService.csproj" />
+  </ItemGroup>
+
 </Project>
