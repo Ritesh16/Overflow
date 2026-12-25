@@ -10,7 +10,7 @@ namespace QuestionService.Models
         public required string Name { get; set; }
         [MaxLength(50)]
         public required string Slug { get; set; }
-        [MaxLength(100)]
+        [MaxLength(1000)]
         public required string Description { get; set; }
     }
 }

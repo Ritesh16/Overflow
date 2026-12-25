@@ -13,6 +13,7 @@ var questionDb = postgres.AddDatabase("questionDb");
 builder.AddDotnetProject("question-service", "../QuestionService/QuestionService.csproj")
     .WithReference(keycloak)
     .WithReference(questionDb)
-    .WaitFor(keycloak);
+    .WaitFor(keycloak)
+    .WaitFor(questionDb);
 
 builder.Build().Run();
